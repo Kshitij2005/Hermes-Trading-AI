@@ -1,0 +1,16 @@
+ticker,signal
+AAPL,"Signal: BUY
+Confidence: 75
+Reason: The overall bullish news sentiment and strong performance in the backtest outweigh the bearish news sentiment, making AAPL a promising long-term investment."
+MSFT,"Signal: BUY
+Confidence: 85
+Reason: Despite recent market downturns, the news sentiment analysis suggests that MSFT has strong fundamentals and potential long-term opportunities, making it a promising buy."
+GOOGL,"Signal: BUY
+Confidence: 85
+Reason: The bullish news sentiment and historical backtest performance indicate strong potential for a rebound in GOOGL."
+META,"Signal: HOLD
+Confidence: 40
+Reason: Given the bearish news sentiment and historical backtest performance, it's recommended to maintain a neutral position and avoid taking any immediate action, but closely monitor the market for potential entry points in the future."
+NVDA,"Signal: BUY
+Confidence: 87
+Reason: The overall bullish sentiment with high confidence from multiple news sources, combined with strong historical backtest performance, supports a buy signal for NVDA."

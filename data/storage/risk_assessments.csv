@@ -1,0 +1,16 @@
+ticker,risk_assessment
+AAPL,"Decision: REDUCED
+Position Size: 15%
+Reason: The trading signal is approved, but the Sharpe Ratio of 0.50 is below 1.0, suggesting the strategy is not significantly profitable, and the position size should be reduced."
+MSFT,"Decision: REJECTED
+Position Size: 0%
+Reason: The trading signal failed the risk rules as the Sharpe Ratio is below 0."
+GOOGL,"Decision: APPROVED
+Position Size: 15%
+Reason: The trading signal has a Sharpe Ratio above 1.0 (2.25) and a Max Drawdown of -12.29%, which is better than the threshold of -20% for approval."
+META,"Decision: REJECTED
+Position Size: 0%
+Reason: The trading signal was REJECTED due to the Sharpe Ratio being below 0, which is one of the defined risk rules."
+NVDA,"Decision: REDUCED
+Position Size: 15%
+Reason: The trading signal is approved, but the Sharpe Ratio is below 1.0, which triggers a position reduction according to the risk rules."

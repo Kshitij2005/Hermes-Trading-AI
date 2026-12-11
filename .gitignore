@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+frontend/build/
+.env
+hermes/.env
+frontend/.env
+.DS_Store

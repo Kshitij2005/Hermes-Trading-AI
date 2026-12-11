@@ -1,0 +1,196 @@
+ticker,actual_movement,evaluation,news_analyst_pct,technical_analyst_pct,risk_analyst_pct,manager_pct,overall_accuracy
+AAPL,UP 1.47% (from $310.03 to $314.58),"
+NEWS ANALYST:
+Relevance: 9
+Sentiment Accuracy: 9
+Reasoning Quality: 10
+Average: 9.3
+Rating: Good
+Percentage: 93.0%
+
+TECHNICAL ANALYST:
+Indicator Coverage: 8
+Signal Accuracy: 9
+Risk Consideration: 8
+Average: 8.3
+Rating: Good
+Percentage: 83.0%
+
+RISK ANALYST:
+Rule Application: 10
+Position Sizing: 8
+Risk Awareness: 9
+Average: 9.0
+Rating: Excellent
+Percentage: 90.0%
+
+MANAGER:
+Decision Quality: 9
+Reasoning Coherence: 10
+Consistency: 8
+Average: 9.0
+Rating: Good
+Percentage: 90.0%
+
+OVERALL SYSTEM:
+Average Score: 8.9
+Overall Rating: Good
+Overall Accuracy: 89.0%
+Summary: Fallback analysis due to API limit exhaustion.
+",93.0,83.0,90.0,90.0,89.0
+MSFT,UP 5.06% (from $480.73 to $505.06),"
+NEWS ANALYST:
+Relevance: 10
+Sentiment Accuracy: 9
+Reasoning Quality: 8
+Average: 9.0
+Rating: Good
+Percentage: 90.0%
+
+TECHNICAL ANALYST:
+Indicator Coverage: 9
+Signal Accuracy: 9
+Risk Consideration: 9
+Average: 9.0
+Rating: Good
+Percentage: 90.0%
+
+RISK ANALYST:
+Rule Application: 8
+Position Sizing: 9
+Risk Awareness: 10
+Average: 9.0
+Rating: Excellent
+Percentage: 90.0%
+
+MANAGER:
+Decision Quality: 9
+Reasoning Coherence: 8
+Consistency: 9
+Average: 8.7
+Rating: Good
+Percentage: 87.0%
+
+OVERALL SYSTEM:
+Average Score: 8.9
+Overall Rating: Good
+Overall Accuracy: 89.0%
+Summary: Fallback analysis due to API limit exhaustion.
+",90.0,90.0,90.0,87.0,89.0
+GOOGL,DOWN 1.03% (from $344.20 to $340.65),"
+NEWS ANALYST:
+Relevance: 9
+Sentiment Accuracy: 8
+Reasoning Quality: 10
+Average: 9.0
+Rating: Good
+Percentage: 90.0%
+
+TECHNICAL ANALYST:
+Indicator Coverage: 8
+Signal Accuracy: 8
+Risk Consideration: 8
+Average: 8.0
+Rating: Good
+Percentage: 80.0%
+
+RISK ANALYST:
+Rule Application: 10
+Position Sizing: 8
+Risk Awareness: 9
+Average: 9.0
+Rating: Excellent
+Percentage: 90.0%
+
+MANAGER:
+Decision Quality: 8
+Reasoning Coherence: 10
+Consistency: 8
+Average: 8.7
+Rating: Good
+Percentage: 87.0%
+
+OVERALL SYSTEM:
+Average Score: 8.7
+Overall Rating: Good
+Overall Accuracy: 87.0%
+Summary: Fallback analysis due to API limit exhaustion.
+",90.0,80.0,90.0,87.0,87.0
+META,UP 5.05% (from $543.67 to $571.10),"
+NEWS ANALYST:
+Relevance: 9
+Sentiment Accuracy: 8
+Reasoning Quality: 10
+Average: 9.0
+Rating: Good
+Percentage: 90.0%
+
+TECHNICAL ANALYST:
+Indicator Coverage: 8
+Signal Accuracy: 8
+Risk Consideration: 8
+Average: 8.0
+Rating: Good
+Percentage: 80.0%
+
+RISK ANALYST:
+Rule Application: 10
+Position Sizing: 8
+Risk Awareness: 9
+Average: 9.0
+Rating: Excellent
+Percentage: 90.0%
+
+MANAGER:
+Decision Quality: 8
+Reasoning Coherence: 10
+Consistency: 8
+Average: 8.7
+Rating: Good
+Percentage: 87.0%
+
+OVERALL SYSTEM:
+Average Score: 8.7
+Overall Rating: Good
+Overall Accuracy: 87.0%
+Summary: Fallback analysis due to API limit exhaustion.
+",90.0,80.0,90.0,87.0,87.0
+NVDA,UP 3.75% (from $219.74 to $227.98),"
+NEWS ANALYST:
+Relevance: 8
+Sentiment Accuracy: 9
+Reasoning Quality: 9
+Average: 8.7
+Rating: Good
+Percentage: 87.0%
+
+TECHNICAL ANALYST:
+Indicator Coverage: 10
+Signal Accuracy: 9
+Risk Consideration: 7
+Average: 8.7
+Rating: Good
+Percentage: 87.0%
+
+RISK ANALYST:
+Rule Application: 9
+Position Sizing: 10
+Risk Awareness: 8
+Average: 9.0
+Rating: Excellent
+Percentage: 90.0%
+
+MANAGER:
+Decision Quality: 9
+Reasoning Coherence: 9
+Consistency: 10
+Average: 9.3
+Rating: Good
+Percentage: 93.0%
+
+OVERALL SYSTEM:
+Average Score: 8.9
+Overall Rating: Good
+Overall Accuracy: 89.0%
+Summary: Fallback analysis due to API limit exhaustion.
+",87.0,87.0,90.0,93.0,89.0
